@@ -1,0 +1,31 @@
+# Dataset
+food.csv
+
+# Generated data
+*.parquet
+*.delta
+*.snappy
+
+# Generated directories
+alice_wordcounts/
+challenge-data/
+lab5-data/
+real_output_results/
+*_data/
+
+# Hadoop runtime data
+namenode/
+datanode/
+historyserver/
+nodemanager/
+resourcemanager/
+
+# Spark downloads
+spark/downloads/
+
+# Backup files
+*.bak*
+
+# Python cache
+__pycache__/
+*.pyc
